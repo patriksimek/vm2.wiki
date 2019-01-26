@@ -4,7 +4,7 @@ If you're looking for a solution to run untrusted code, you should take a look a
 |---|---|
 | Pure JS library. | Requires compilation. |
 | Shares thread with the host. | Runs in a separate thread. |
-| Shares JS primitives with the host. | Primitives need to be copied to the host and back. |
+| Shares JS primitives with the host. | Primitives need to be copied to the isolate and back. |
 | Shares Buffer with the host. | Buffers are represented as TypedArrays. |
 | Shares JS functions with the host. | To pass a function, you need to create references explicitly. |
 | Much easier to use. | Take some time and practice to do things right. |
